@@ -1,0 +1,15 @@
+D:\DotNet\DotNetRoute\Assignments\Advanced\AdvancedC1\bin\Debug\net10.0\AdvancedC1.exe
+D:\DotNet\DotNetRoute\Assignments\Advanced\AdvancedC1\bin\Debug\net10.0\AdvancedC1.deps.json
+D:\DotNet\DotNetRoute\Assignments\Advanced\AdvancedC1\bin\Debug\net10.0\AdvancedC1.runtimeconfig.json
+D:\DotNet\DotNetRoute\Assignments\Advanced\AdvancedC1\bin\Debug\net10.0\AdvancedC1.dll
+D:\DotNet\DotNetRoute\Assignments\Advanced\AdvancedC1\bin\Debug\net10.0\AdvancedC1.pdb
+D:\DotNet\DotNetRoute\Assignments\Advanced\AdvancedC1\obj\Debug\net10.0\AdvancedC1.GeneratedMSBuildEditorConfig.editorconfig
+D:\DotNet\DotNetRoute\Assignments\Advanced\AdvancedC1\obj\Debug\net10.0\AdvancedC1.AssemblyInfoInputs.cache
+D:\DotNet\DotNetRoute\Assignments\Advanced\AdvancedC1\obj\Debug\net10.0\AdvancedC1.AssemblyInfo.cs
+D:\DotNet\DotNetRoute\Assignments\Advanced\AdvancedC1\obj\Debug\net10.0\AdvancedC1.csproj.CoreCompileInputs.cache
+D:\DotNet\DotNetRoute\Assignments\Advanced\AdvancedC1\obj\Debug\net10.0\AdvancedC1.dll
+D:\DotNet\DotNetRoute\Assignments\Advanced\AdvancedC1\obj\Debug\net10.0\refint\AdvancedC1.dll
+D:\DotNet\DotNetRoute\Assignments\Advanced\AdvancedC1\obj\Debug\net10.0\AdvancedC1.pdb
+D:\DotNet\DotNetRoute\Assignments\Advanced\AdvancedC1\obj\Debug\net10.0\AdvancedC1.genruntimeconfig.cache
+D:\DotNet\DotNetRoute\Assignments\Advanced\AdvancedC1\obj\Debug\net10.0\ref\AdvancedC1.dll
+D:\DotNet\DotNetRoute\Assignments\Advanced\AdvancedC1\obj\Debug\net10.0\AdvancedC1.csproj.Up2Date
